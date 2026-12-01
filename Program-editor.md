@@ -14,6 +14,7 @@ Parts have the same colour everywhere in the app (part cards, zone bars, the eff
 | Program name | Click to rename. Max. 16 characters, no accents (the unit can't show them). |
 | **BPM** | The program's tempo – used by the arpeggio and tempo-synced effects. |
 | **Live** | Sends every edit to the unit right away so you hear it (see below). |
+| **A/B** | With **Live** on: switches between hearing your edits and the saved version (see below). |
 | *Unsaved · n changes* | How many values differ from what's stored in the slot. |
 | **Revert** | Throws all unsaved edits away. |
 | **Save to P…** | Writes the program back to its own slot (the button shows the slot number). |
@@ -26,6 +27,10 @@ You can also open a program from **MY PROGRAMS** in the sidebar or from **Librar
 
 - **Live off** (default): edits stay in the editor only. The unit keeps playing whatever it played.
 - **Live on**: the unit switches to this program and every edit is sent to its **temporary memory** (Roland calls it the *Temporary Program*). You hear it while you play, but nothing is stored – switch programs on the unit and the edit is gone from the unit (not from the editor).
+- **A/B** (appears next to **Live** while it is on): click it to hear and see the **saved version** of the program instead of your edits – the unit plays it and every tab shows its values – click again to get your edits back. The top bar shows *Playing the saved version* meanwhile. Use it to tell whether an edit really sounds better. Only the values that differ are sent, so the switch is instant – play a chord, press **Ctrl+B** (macOS: **⌘B**), play it again.
+  - It needs unsaved edits – with none, both versions are the same.
+  - While the saved version is shown, editing is paused (the editor greys out); the *Unsaved* count still counts your edits. Switch back to change anything.
+  - **Save**, **Revert** and turning **Live** off end the comparison. Turning **Live** off while the saved version plays brings your edits back into the editor, but the unit keeps playing the saved version until you turn **Live** on again.
 - **Save to P…** stores it for good. The editor first reads the slot's current contents and keeps a **safety copy** (see [[Backups]]), then writes the program and reads it back to check that the unit holds exactly what was sent.
 - To keep the original and have the edited version in another slot, first copy the program to a free slot in **[[Library]] → Programs** (drag with **Ctrl**), then open and edit the copy.
 

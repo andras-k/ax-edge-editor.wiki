@@ -18,6 +18,7 @@ These only work while the **Program** screen is shown.
 |---|---|---|
 | **Ctrl+Z** | **⌘Z** | **Undo** – takes the last edit back. |
 | **Ctrl+Y** or **Ctrl+Shift+Z** | **⇧⌘Z** | **Redo** – puts an undone edit back. |
+| **Ctrl+B** | **⌘B** | **A/B** – with **Live** on, switches between the saved version of the program (played by the unit and shown in the editor) and your edits. Does nothing without unsaved edits. |
 | **PgUp** (or **Ctrl+PgUp**) | **PgUp** (or **⌘PgUp**) | Previous program – the same as **‹** in the top bar. |
 | **PgDn** (or **Ctrl+PgDn**) | **PgDn** (or **⌘PgDn**) | Next program – the same as **›**. |
 
