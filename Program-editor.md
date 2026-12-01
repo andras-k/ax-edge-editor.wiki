@@ -15,13 +15,22 @@ Parts have the same colour everywhere in the app (part cards, zone bars, the eff
 | **BPM** | The program's tempo – used by the arpeggio and tempo-synced effects. |
 | **Live** | Sends every edit to the unit right away so you hear it (see below). |
 | **A/B** | With **Live** on: switches between hearing your edits and the saved version (see below). |
-| *Unsaved · n changes* | How many values differ from what's stored in the slot. |
+| *Unsaved · n changes* | How many settings differ from what's stored in the slot. Click it for the list of changes (see below). |
 | **Revert** | Throws all unsaved edits away. |
 | **Save to P…** | Writes the program back to its own slot (the button shows the slot number). |
 
 You can also open a program from **MY PROGRAMS** in the sidebar or from **Library → Programs**.
 
 **↶ / ↷** next to **Revert** undo and redo the last edits. Undo, redo, saving and switching programs also have keyboard shortcuts – see [[Keyboard shortcuts|Keyboard-shortcuts]].
+
+### What did I change? – the change list
+
+Click the orange *Unsaved · n changes* badge in the top bar. A list opens with every setting that differs from the version stored in the slot, grouped like the tabs (**Program**, each part, **Part 1 MFX** …, **Chorus**, **Reverb**, **Part 1 EQ** …, **Arpeggio**, **Vocoder**, **Carrier**). Each line shows the **saved value → your edit**, read the way the editor shows it: notes (*C-1 → C2*), dB, Hz, tone names, effect types and their parameter names.
+
+- The list counts settings, and so does the badge – a renamed program is one change, however many letters you typed.
+- *Other data: n B* means bytes changed that the editor has no name for (for example parameters the editor doesn't show). They are still saved and reverted with the rest.
+- While **A/B** plays the saved version, the list still shows your edits.
+- To undo a single change, use **↶** (Ctrl+Z / ⌘Z); **Revert** throws all of them away.
 
 ### Live, Save and Revert in detail
 
