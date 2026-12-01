@@ -44,7 +44,11 @@ One coloured bar per part above a keyboard.
 - Drag an **end** of a bar to change the lowest / highest key.
 - Drag the **middle** of a bar to move the whole range (keeps its width).
 - Click anywhere in a lane to select that part; clicking outside the bar moves the nearer end there.
-- An arrow (⟵ / ⟶) means the range goes past the drawn keyboard (C1–C7).
+- The keyboard covers the **whole range C-1 to G9** – everything the AX-Edge can play with **Octave** −3 … +3.
+- If the window is too narrow for all of it, the keyboard **scrolls sideways**: swipe sideways on the trackpad, hold **Shift** and turn the mouse wheel, or drag a bar's end against the left / right edge and hold it there.
+- The strip **above the bars** then shows the whole range in small: every part's range as a thin line, the notes you are playing, and a frame around the part you see. Drag the frame, or click anywhere in the strip to jump there.
+- When you play notes outside the visible part (for example with Octave +3), the keyboard scrolls to show them.
+- An arrow (⟵ / ⟶) means the range goes on past the visible part; a short stub at the edge means the whole range is out of view on that side.
 - A vertical line marks a **split point**: where one part's range ends and another's starts on the next key.
 
 Typical uses: a **split** (bass on the left, lead on the right – ranges next to each other) or a **layer** (two parts over the same range).
