@@ -6,6 +6,13 @@
 2. **[[Connect the AX-Edge|Connecting]]** – USB cable or Bluetooth.
 3. **[[First steps|First-steps]]** – open a program, hear your edits live, save, back up.
 
+## User guide
+
+- **[[Program editor|Program-editor]]** – parts and zones, controllers, effects, EQ, arpeggio, vocoder, Live and saving
+- **[[Library]]** – rearranging programs, setlists and PC libraries, user tones
+- **[[Backups]]** – full backups, automatic safety copies, restoring
+- **[[System settings|System-settings]]** – tuning, velocity, MIDI, master EQ and compressor
+
 Something not working? See **[[Troubleshooting]]**.
 
 ## Is it safe for my instrument?

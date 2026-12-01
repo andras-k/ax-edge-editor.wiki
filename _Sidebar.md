@@ -4,6 +4,10 @@
 - [[Installation]]
 - [[Connecting]]
 - [[First steps|First-steps]]
+- [[Program editor|Program-editor]]
+- [[Library]]
+- [[Backups]]
+- [[System settings|System-settings]]
 - [[Troubleshooting]]
 
 ---
