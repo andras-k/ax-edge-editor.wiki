@@ -33,6 +33,24 @@ If you switch to another program or close the window with unsaved edits, the edi
 
 > When a program is opened it is shown from the cache at once and then checked against the unit. If someone changed it on the unit in the meantime, the editor says so and shows the current version.
 
+## Copy from another program
+
+**Copy from…** (right of the tabs) takes settings over from another program into the one you are editing – for example "the MFX of part 2 from P012 into part 1", or "the reverb and arpeggio of P003". It opens a panel:
+
+1. Pick the **source program** in the list at the top.
+2. **FROM A PART** – choose the part to take from and the part *of this program* to put it into (they can differ), then tick what to copy:
+   - **Sound & mix** – tone, level, pan, tuning, mono/poly and effect sends,
+   - **Zones** – key and velocity ranges, on/off, the arpeggio and controller switches,
+   - **EQ** and **MFX** – that part's EQ and its effect.
+3. **FROM THE WHOLE PROGRAM** – tick **IFX**, **Chorus**, **Reverb**, **Arpeggio**, **Vocoder** (the vocoder settings together with the carrier's tone, zone and EQ) or **Controllers** (the functions and sources of the ribbon, mod bar, knob, pedal and buttons – not the name, level or tempo).
+4. Click **Copy in**.
+
+Things to know:
+
+- The source is **read fresh from the unit**, so you get what is really stored there. Without a connection you can only copy from programs the editor already knows whole (from a backup or the cache); otherwise it asks you to connect.
+- The copied settings are **ordinary unsaved edits**: you hear them with **Live** on, **Undo** (⌘Z on macOS, Ctrl+Z on Windows) takes the whole copy back in one step, **Revert** throws them away, and nothing is stored on the unit until you **Save**.
+- The source program itself is never changed.
+
 ## Parts & zones
 
 ### Part cards
