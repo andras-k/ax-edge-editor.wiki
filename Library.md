@@ -25,7 +25,7 @@ A bubble next to the pointer always says what the drop will do. The rules:
 | **Hold Ctrl** while dropping | Copy instead of move (within the unit). | – |
 | **Esc** | Cancel the drag. | |
 
-Moving a program within the unit **shifts** the slots in between, like moving a song in a playlist. Keyboard alternative: select a slot and press **Alt+↑ / Alt+↓**.
+Moving a program within the unit **shifts** the slots in between, like moving a song in a playlist. Keyboard alternative: select a slot and press **Alt+↑ / Alt+↓** (macOS: **⌥↑ / ⌥↓**); all keys are listed in [[Keyboard shortcuts|Keyboard-shortcuts]].
 
 A **backup** on the right is read only: you can drag programs *from* it into the unit (to bring back an old version), not into it.
 

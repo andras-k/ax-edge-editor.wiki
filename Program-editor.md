@@ -20,6 +20,8 @@ Parts have the same colour everywhere in the app (part cards, zone bars, the eff
 
 You can also open a program from **MY PROGRAMS** in the sidebar or from **Library → Programs**.
 
+**↶ / ↷** next to **Revert** undo and redo the last edits. Undo, redo, saving and switching programs also have keyboard shortcuts – see [[Keyboard shortcuts|Keyboard-shortcuts]].
+
 ### Live, Save and Revert in detail
 
 - **Live off** (default): edits stay in the editor only. The unit keeps playing whatever it played.

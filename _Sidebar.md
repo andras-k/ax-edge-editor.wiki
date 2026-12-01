@@ -5,6 +5,7 @@
 - [[Connecting]]
 - [[First steps|First-steps]]
 - [[Program editor|Program-editor]]
+- [[Keyboard shortcuts|Keyboard-shortcuts]]
 - [[Library]]
 - [[Backups]]
 - [[System settings|System-settings]]
