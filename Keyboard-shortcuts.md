@@ -1,5 +1,18 @@
 The editor can be used without the mouse for the most common steps. On **macOS** the shortcuts use **⌘ Command**, on **Windows** **Ctrl** – the tooltips of the buttons always show the keys of your system.
 
+## The menu bar on macOS
+
+On a Mac the app has its own menus at the top of the screen, and they list the same shortcuts as the tables below:
+
+- **AX Edge Editor** → **About AX Edge Editor** shows the version you are running, with links to this guide and to the project on GitHub. **Hide**, **Quit** and the rest are the usual macOS items.
+- **Program** – **Save**, **Compare A/B**, **Previous program**, **Next program**.
+- **Edit** – **Undo**, **Redo**. With the cursor in a text field (program name, tempo) they undo your typing there.
+- **View** – **Program**, **Library**, **Backups**, **System** (⌘1–⌘4).
+- **Window** – **Minimize** (⌘M) and **Zoom**.
+- **Help** – opens this guide, or **Report a Problem** on GitHub.
+
+The menu names follow the app language (**English** or **Čeština**). The macOS items **Services**, **Hide**, **Hide Others**, **Show All** and **Quit** stay in English.
+
 ## Anywhere in the app
 
 | Windows | macOS | What it does |
