@@ -8,7 +8,7 @@ You need a connection to the AX-Edge (or the virtual unit) – the tone is read 
 
 ## The window
 
-- **Top bar**: the tone's slot and **name** (16 characters), its **category**, the switch between **Visual** and **Detail**, **Play on the AX-Edge**, **Import from ZENOLOGY…**, **Revert** and **Save**.
+- **Top bar**: the tone's slot and **name** (16 characters), its **category**, the switch between **Visual** and **Detail**, **Play on the AX-Edge**, **Tools…** (import from ZENOLOGY, copy or swap partials), **↶ / ↷** (undo, redo), **Revert** and **Save**.
 
 ### Visual
 
@@ -69,9 +69,20 @@ Picking **WAVE L** also sets the bank (**WAVE GROUP** and **WAVE GROUP ID**) and
 
 The names are read from the AX-Edge the first time you open a tone editor – about half a minute over Bluetooth, shown in the status bar – and then remembered on your computer (Windows: `%LOCALAPPDATA%\AxEdgeEditor\wave-list.json`, macOS: `~/Library/Application Support/AxEdgeEditor/wave-list.json`). When you install or remove an expansion, the editor notices and reads them again; **Read again from the AX-Edge** in the browser does it by hand. A tone that uses an expansion that isn't on the unit shows the wave as a number, e.g. *EXZ007 #12*.
 
+## Undo, copying and swapping partials
+
+**↶ / ↷** in the top bar (**Ctrl+Z** / **Ctrl+Y** on Windows, **⌘Z** / **⇧⌘Z** on macOS) undo and redo the edits in this window, one step per action – a dragged envelope point, a copied partial or an imported tone is one step each. Undone values are sent to the unit too when **Play on the AX-Edge** is on. **Revert** clears the undo list.
+
+**Tools…** → **COPY / SWAP PARTIALS** works on whole partials, like ZENOLOGY's partial **COPY** and **EXCHANGE**. Pick two partials (the first one starts at the partial you are looking at), then:
+
+- **Copy** – every setting of the first partial (OSC, filter, amp, envelopes, LFOs, EQ, key and velocity range) replaces the second one. The second partial keeps its on/off switch, so switch it on with its dot if you want to hear the copy.
+- **Swap** – the two partials change places, switches included; the tone sounds the same, only the numbering changes. With a **STRUCTURE** pair (1-2, 3-4) swapping changes which partial modulates which.
+
+Both are one undo step.
+
 ## Importing a ZENOLOGY tone
 
-**Import from ZENOLOGY…** in the top bar loads a tone you made in ZENOLOGY into the tone you are editing, without a USB stick:
+**Tools…** → **Import from ZENOLOGY…** in the top bar loads a tone you made in ZENOLOGY into the tone you are editing, without a USB stick:
 
 1. Pick a ZENOLOGY user bank (`.bin`) or a tone export (`.svz`). The dialog starts in ZENOLOGY's own folder when it finds it – on macOS `~/Library/Application Support/Roland Cloud/ZENOLOGY`, on Windows it looks in `%APPDATA%\Roland Cloud\ZENOLOGY`; otherwise browse to the folder ZENOLOGY shows for its user banks.
 2. A file with one tone loads at once. A bank shows its tones (empty **INITIAL TONE** slots are left out); search by name or category, then **Use tone** or double-click.

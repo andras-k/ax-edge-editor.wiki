@@ -62,4 +62,4 @@ See [[Library]] for dragging and rearranging programs.
 
 - A **text field** that has the cursor keeps its own keys: **⌘Z / Ctrl+Z** in the program name undoes your typing there, not an edit of the program. Click outside the field first.
 - In a **list** or on a **slider** that has focus, **PgUp / PgDn** and the arrow keys move within it. Click an empty spot of the window to take the focus away.
-- Undo, redo and the program shortcuts only act on the **Program** screen; **Ctrl+S / ⌘S** only when something is unsaved.
+- In a [[tone editor|Tone-editor]] window, **Undo** and **Redo** act on that tone's edits. In the main window, undo, redo and the program shortcuts only act on the **Program** screen; **Ctrl+S / ⌘S** only when something is unsaved.
