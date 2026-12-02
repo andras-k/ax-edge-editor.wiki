@@ -12,10 +12,11 @@ You need a connection to the AX-Edge (or the virtual unit) – the tone is read 
 
 ### Visual
 
-**Visual** (like ZENOLOGY's **VISUAL EDIT**) shows one partial at a time – pick it with **PARTIAL 1–4** above the panels (a grey dot means the partial is switched off). Six panels:
+**Visual** (like ZENOLOGY's **VISUAL EDIT**) shows one partial at a time – pick it with **PARTIAL 1–4** above the panels (a grey dot means the partial is switched off). Eight panels:
 
 - **OSC** – oscillator type, **WAVE L** / **WAVE R** (click to choose a wave, see below) and the settings of the chosen oscillator.
 - **PITCH** – the pitch envelope, tuning and how much the envelope and the LFOs move the pitch.
+- **LFO 1** and **LFO 2** – the LFO's waveform over time, rate, offset, delay and fade; with the **STEP** waveform also its steps.
 - **FILTER** – a curve of the filter, its type, cutoff, resonance and their key and velocity response.
 - **FILTER ENV** – the filter envelope, its depth and velocity sensitivity, and the LFO depths on the filter.
 - **AMP** – the amp envelope, level, pan, velocity sensitivity and the LFO depths on the volume.
@@ -25,7 +26,15 @@ Drag a point of an envelope: **sideways** changes its time (**T1–T4**), **up a
 
 The **FILTER** curve has one point at the cutoff: drag it **sideways** for **CUTOFF**, **up** for more **RESONANCE** (on the 0 dB line it is 0). The curve follows the filter type (**LPF**, **BPF**, **HPF**, **PKG**, **LPF2**, **LPF3**, or a **VCF** model with its **FILTER SLOPE** and **HPF CUTOFF**). It is an approximation: the shape is right, but the frequencies on the axis are a guess, because Roland doesn't publish how a cutoff value turns into Hz.
 
-A panel only shows the settings that do something with the partial's current choices – for example **WAVE L** only with a **PCM** oscillator, **PULSE WIDTH** only with **VA**, **VCF TYPE** only with the **VCF** filter, and no cutoff settings while the filter is **OFF**. Change the type and the right settings appear. Their values are kept, so switching back brings them back unchanged.
+The **LFO** graph shows the waveform as it plays after you press a key: the dashed outline is how much of it you get, so you see **DELAY TIME** and **FADE TIME** with **FADE MODE** (for **OFF-IN** and **OFF-OUT** the line marks where the key is released). Drag the point at the end of the delay or of the fade **sideways** to change them. **RATE** sets how many waves fit the graph; with **TEMPO SYNC SW** on, the graph is two beats long. Like the envelopes, this is a picture of the settings, not a timing in seconds.
+
+With **WAVEFORM** set to **STEP**, the step editor appears under the graph:
+
+- drag a step **up or down** for its value (−72…+72); drag across several steps to draw them in one go;
+- click the strip above the steps to set **STEP LENGTH** (how many steps loop);
+- click a step's **number** to choose its **curve**: flat, square variations, saws, exponential and charging curves, S-curves, triangle and bumps, the same 37 shapes as in ZENOLOGY. The step's value scales the curve.
+
+A panel only shows the settings that do something with the partial's current choices – for example **WAVE L** only with a **PCM** oscillator, **PULSE WIDTH** only with **VA**, **VCF TYPE** only with the **VCF** filter, no cutoff settings while the filter is **OFF**, **RATE NOTE** instead of **RATE** with **TEMPO SYNC SW**, and **STEP LENGTH** only with the **STEP** waveform. Change the type and the right settings appear. Their values are kept, so switching back brings them back unchanged.
 
 Everything you change here is an ordinary edit: you hear it with **Play on the AX-Edge**, and **Revert** / **Save** work as usual. The editor opens in the mode you used last.
 
@@ -62,6 +71,6 @@ Switch on **Play on the AX-Edge**: part 1 of the program currently selected on t
 
 Closing the window with unsaved edits asks whether to save them.
 
-> Not yet: the other graphs of *VISUAL EDIT* (LFO and step LFO, oscillator shape, key and velocity ranges), restoring tone safety copies from the **Backups** screen, and importing ZENOLOGY tones.
+> Not yet: the other graphs of *VISUAL EDIT* (oscillator shape, key and velocity ranges), restoring tone safety copies from the **Backups** screen, and importing ZENOLOGY tones.
 
 Back to **[[Library]]**
