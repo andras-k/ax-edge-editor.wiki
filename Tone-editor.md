@@ -85,10 +85,9 @@ Switch on **Play on the AX-Edge**: part 1 of the program currently selected on t
 
 ## Saving
 
-**Save** writes the tone into its slot on the unit. Like every write, the editor first keeps a **safety copy** of the old tone (`T012 Name 2026-12-02 183000.syx`, see [[Backups]]), then reads the slot back to check it. Every program that uses this tone sounds different from now on – check **USED IN** in [[Library]] first. **Revert** throws away the unsaved edits.
+**Save** writes the tone into its slot on the unit. Like every write, the editor first keeps a **safety copy** of the old tone (`T012 Name 2026-12-02 183000.syx`, see [[Backups]]), then reads the slot back to check it. Every program that uses this tone sounds different from now on – check **USED IN** in [[Library]] first. To go back, restore the safety copy on the **Tones** tab of [[Backups]]. **Revert** throws away the unsaved edits.
 
 Closing the window with unsaved edits asks whether to save them.
 
-> Not yet: restoring tone safety copies from the **Backups** screen.
 
 Back to **[[Library]]**

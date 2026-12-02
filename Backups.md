@@ -31,7 +31,7 @@ In the list on the left they appear together as **Safety copies of slots**.
 ## Restoring a program
 
 1. Pick a full backup or **Safety copies of slots** on the left.
-2. Find the program in **Programs in the backup** (use **Search…**).
+2. Find the program on the **Programs** tab (use **Search…**).
 3. Choose **Restore into slot** – it can be the original slot or any other one.
 4. Click **Restore to P…** and confirm with **Write**.
 
@@ -41,8 +41,14 @@ The target slot is itself backed up first, and the written program is read back 
 
 You can also drag programs from a backup into the unit in **Library → Programs** – handy when you want to restore several at once.
 
+## Restoring a user tone
+
+The **Tones** tab next to **Programs** lists the user tones of the selected backup: all 256 of a full backup, or the safety copies taken before the [[Tone editor|Tone-editor]] saved a tone (the tab opens by itself when there are only tone copies). Restoring works like for a program: pick the tone, choose **Restore into slot** (T001–T256, the original slot or any other) and click **Restore to T…**, then **Write**. The tone slot is backed up first and read back after writing.
+
+> A restored tone changes the sound of **every program that uses it** – check **USED IN** in [[Library]] → Tones first. If that tone is open in a tone editor window, close it without saving, or its **Save** would overwrite the restored tone.
+
 ## What isn't restored from here (yet)
 
-- **User tones** and **system settings** can't be restored from this screen yet. The files are complete, though, so nothing is lost.
+- **System settings** can't be restored from this screen yet. The files are complete, though, so nothing is lost.
 
 Next: **[[System settings|System-settings]]** · Problems? **[[Troubleshooting]]**
