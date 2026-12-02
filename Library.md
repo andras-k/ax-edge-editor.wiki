@@ -49,7 +49,7 @@ A program refers to user tones only **by slot number** (T001–T256), not by con
 - *T017 …: the unit holds an edited version* – same name, different sound.
 - *T017: the unit holds "X", the library expects "Y"* – a different tone is in that slot.
 
-The program will then sound different from when it was saved. **The editor does not write tones** – fix the tone slot on the unit (or in Zenology) if you need the original sound.
+The program will then sound different from when it was saved. Writing programs never writes tones – fix the tone slot in the [[Tone editor|Tone-editor]] (or in Zenology) if you need the original sound.
 
 ### Libraries on the PC (`.axlib`)
 
@@ -71,7 +71,7 @@ A PC library is an ordered list of programs of any length – a setlist, a set o
 
 A list of the 256 user tones: slot, name, category and **USED IN** (which programs play it). Filters: **All**, **Unused**, **Duplicate names**, **Empty (INIT)**; search by name.
 
-Click a tone to see **USED IN PROGRAMS** with the parts that play it; **Open in the editor** jumps to that program.
+Click a tone to see **USED IN PROGRAMS** with the parts that play it; **Open in the editor** jumps to that program. **Edit tone** opens the [[Tone editor|Tone-editor]] for the tone.
 
 Before you overwrite a user tone on the unit (e.g. when importing from Zenology), check here which programs will change their sound.
 

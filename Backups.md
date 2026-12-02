@@ -22,7 +22,7 @@ The newest full backup is also what the editor uses when the unit isn't connecte
 
 ## Safety copies of slots
 
-Whenever the editor overwrites a program slot – **Save** in the program editor, **Write to the unit…** in the [[Library]], or a restore – it first reads the slot's current content and stores it as a safety copy (e.g. `P012 Name 2026-12-01 183000.syx`). You don't have to do anything for it. The status bar and the message after saving name the file.
+Whenever the editor overwrites a program slot – **Save** in the program editor, **Write to the unit…** in the [[Library]], or a restore – or a user tone (**Save** in the [[Tone editor|Tone-editor]], file `T012 Name … .syx`), it first reads the slot's current content and stores it as a safety copy (e.g. `P012 Name 2026-12-01 183000.syx`). You don't have to do anything for it. The status bar and the message after saving name the file.
 
 Safety copies are stored in `%LOCALAPPDATA%\AxEdgeEditor\slot-backups` (macOS: `~/Library/Application Support/AxEdgeEditor/slot-backups`). Writing the **system settings** saves the previous settings there too (`System 2026-12-01 183000.syx`).
 

@@ -96,12 +96,30 @@ The same bars for velocity 1–127: a part only sounds when you play within its 
 | Section | Settings |
 |---|---|
 | **ON / OFF** | Whether the part plays at all. |
-| **TONE** | The first list chooses which tones to show – *User tones* or a preset category; the second picks the tone. Below it: the tone's number and whether it's a user tone or a preset. |
+| **TONE** | A button with the part's tone (number and name). Click it to open the [tone browser](#choosing-a-tone--the-tone-browser). Below it: whether it's a user tone or a preset, and the preset's category. |
 | **KEYBOARD** | **From** / **To** as note names (type e.g. `C2` or `F#3`), **Fade low** / **Fade high** (the part fades in/out over that many keys at the ends of its range – for smooth crossfades), **Velocity from / to**, **Arpeggio in this zone**. |
 | **MIX & TUNING** | Level, Pan, Octave (±3), Coarse (±48 semitones), Fine (±50 cents), Chorus send, Reverb send. |
 | **PLAYING** | Mono / Poly, Legato, Portamento, Unison, Bend range. *Tone* means "use the setting stored in the tone". |
 
 > User tones are referred to **by slot number** (T001–T256). If you later overwrite that user tone slot on the unit, every program that uses it will sound different. **Library → Tones** shows which programs use which tone.
+
+### Choosing a tone – the tone browser
+
+Click the tone button under **TONE** in the inspector (the carrier's tone on the **Vocoder** tab works the same way). The window **Tone for Part n** opens with three columns, like the browser in Roland's Zenology:
+
+1. **TONE LIBRARIES** – **User tones** (T001–T256, your own slots on the unit) or **Preset tones** (P0001–P1296, built into the unit).
+2. **CATEGORIES** – **All**, then the 50 tone categories (*Ac.Piano*, *Synth Lead*, *Synth Pad/Strings* …), each with the number of tones it holds. Greyed-out categories are empty in that library.
+3. **The tones** – number, name and category.
+
+Type in **Search name, number or category…** to narrow the list: `lead`, `pad warm`, `T012`, `P0040` or just `12` all work, and every word must match. **↑ / ↓** in the search box move through the list.
+
+**Double-click** a tone, or select it and click **Use tone** (or press **Enter**), to give it to the part. **Cancel** (or **Esc**) leaves the part as it was.
+
+Things to know:
+
+- The browser opens on the part's current tone, already selected. While the app runs it remembers the library and category you used last.
+- Choosing a tone is an ordinary edit: with **Live** on you hear it at once, **Undo** (⌘Z on macOS, Ctrl+Z on Windows) takes it back, and nothing is stored on the unit until you **Save**.
+- User tone names and categories come from the unit (or the backup you opened); the preset names come with the editor. If **Preset tones** shows 0, the file `preset-tones.json` is missing from the editor's folder – a part keeps its preset, shown by number (e.g. *P0040*).
 
 ## Controllers
 

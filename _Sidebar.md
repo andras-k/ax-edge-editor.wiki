@@ -7,6 +7,7 @@
 - [[Program editor|Program-editor]]
 - [[Keyboard shortcuts|Keyboard-shortcuts]]
 - [[Library]]
+- [[Tone editor|Tone-editor]]
 - [[Backups]]
 - [[System settings|System-settings]]
 - [[Troubleshooting]]
