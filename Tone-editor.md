@@ -16,6 +16,7 @@ You need a connection to the AX-Edge (or the virtual unit) – the tone is read 
 
 - **STRUCTURE** – the four partials as blocks (**OSC → FILTER → AMP → EQ**) and how they are paired. Click a partial's row to open its tab; click its dot to switch the partial on or off. **STRUCTURE 1-2** and **STRUCTURE 3-4** pair partial 2 with 1 and 4 with 3: the second one changes the first – **SYNC** restarts its oscillator, **RING** multiplies the two, **XMOD** and **XMOD2** bend its pitch with the second partial's sound. With **XMOD**/**XMOD2** the second partial's filter, amp and EQ aren't heard (dashed). Only the settings of the chosen structure are shown (e.g. **RING 1-2 LEVEL** with **RING**).
 - **RANGE** – the **KEY** and **VELOCITY** range of every partial: full height where it plays, a slope where it fades. Drag an edge sideways to change **KEY RANGE LOWER** / **UPPER** (or **VEL RANGE**), drag the small dot at the end of a slope to change the fade. A partial that is the second one of a pair plays in its partner's range (shown as *= P1*), so its own range isn't used.
+- **ROUTING** – where each partial's sound goes. Drag a partial's **LEVEL**, **CHORUS** or **REVERB** bar sideways to set its **LEVEL** (AMP), **CHORUS SEND** (AX-EDGE) or **REVERB SEND** (OUTPUT). Click the **DRY** / **MFX** chip to switch its **OUTPUT ASSIGN**: **DRY** goes past the tone's effect and uses the partial's own chorus and reverb sends, **MFX** goes through the tone's effect and uses the MFX's **CHORUS SEND** and **REVERB SEND** instead – the partial's own sends are then dimmed here and greyed out in **Detail**. Both paths meet at the tone's **LEVEL**. The chorus and reverb themselves belong to the program, not the tone.
 
 A partial's tab has eight panels:
 
@@ -78,6 +79,6 @@ Switch on **Play on the AX-Edge**: part 1 of the program currently selected on t
 
 Closing the window with unsaved edits asks whether to save them.
 
-> Not yet: the **ROUTING** page of *VISUAL EDIT*, restoring tone safety copies from the **Backups** screen, and importing ZENOLOGY tones.
+> Not yet: restoring tone safety copies from the **Backups** screen, and importing ZENOLOGY tones.
 
 Back to **[[Library]]**
