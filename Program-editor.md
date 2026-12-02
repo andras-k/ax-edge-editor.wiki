@@ -2,7 +2,7 @@ The **Program** screen edits one program: its parts and zones, controllers, effe
 
 ## How a program is built
 
-A program on the AX-Edge has **four parts**. Each part plays one **tone** – one of your 256 user tones or a built-in preset – over its own key range and velocity range, with its own level, pan, tuning and effect sends. A **fifth part** is the vocoder's **carrier** (see [Vocoder](#vocoder)).
+A program on the AX-Edge has **four parts**. Each part plays one **tone** – one of your 256 user tones, a built-in preset or a tone of an installed expansion (EXZ) – over its own key range and velocity range, with its own level, pan, tuning and effect sends. A **fifth part** is the vocoder's **carrier** (see [Vocoder](#vocoder)).
 
 Parts have the same colour everywhere in the app (part cards, zone bars, the effects diagram, the controller matrix, the library), so you can follow one part across tabs.
 
@@ -96,7 +96,7 @@ The same bars for velocity 1–127: a part only sounds when you play within its 
 | Section | Settings |
 |---|---|
 | **ON / OFF** | Whether the part plays at all. |
-| **TONE** | A button with the part's tone (number and name). Click it to open the [tone browser](#choosing-a-tone--the-tone-browser). Below it: whether it's a user tone or a preset, and the preset's category. For a user tone, **Edit tone** opens it in the [[tone editor\|Tone-editor]] – saving it there changes every program that uses that tone. Preset tones can't be edited; choose a user tone instead. |
+| **TONE** | A button with the part's tone (number and name). Click it to open the [tone browser](#choosing-a-tone--the-tone-browser). Below it: whether it's a user tone, a preset (with its category) or an expansion tone (with the expansion's name). For a user tone, **Edit tone** opens it in the [[tone editor\|Tone-editor]] – saving it there changes every program that uses that tone. Preset and expansion tones can't be edited; choose a user tone instead. |
 | **KEYBOARD** | **From** / **To** as note names (type e.g. `C2` or `F#3`), **Fade low** / **Fade high** (the part fades in/out over that many keys at the ends of its range – for smooth crossfades), **Velocity from / to**, **Arpeggio in this zone**. |
 | **MIX & TUNING** | Level, Pan, Octave (±3), Coarse (±48 semitones), Fine (±50 cents), Chorus send, Reverb send. |
 | **PLAYING** | Mono / Poly, Legato, Portamento, Unison, Bend range. *Tone* means "use the setting stored in the tone". |
@@ -107,7 +107,7 @@ The same bars for velocity 1–127: a part only sounds when you play within its 
 
 Click the tone button under **TONE** in the inspector (the carrier's tone on the **Vocoder** tab works the same way). The window **Tone for Part n** opens with three columns, like the browser in Roland's Zenology:
 
-1. **TONE LIBRARIES** – **User tones** (T001–T256, your own slots on the unit) or **Preset tones** (P0001–P1296, built into the unit).
+1. **TONE LIBRARIES** – **User tones** (T001–T256, your own slots on the unit), **Preset tones** (P0001–P1296, built into the unit) and one library for every expansion installed on your AX-Edge (for example *Symphonique Str*, marked *EXZ009 · expansion*). Expansion tones are numbered in the order the unit lists them (E001, E002 …).
 2. **CATEGORIES** – **All**, then the 50 tone categories (*Ac.Piano*, *Synth Lead*, *Synth Pad/Strings* …), each with the number of tones it holds. Greyed-out categories are empty in that library.
 3. **The tones** – number, name and category.
 
@@ -119,6 +119,7 @@ Things to know:
 
 - The browser opens on the part's current tone, already selected. While the app runs it remembers the library and category you used last.
 - Choosing a tone is an ordinary edit: with **Live** on you hear it at once, **Undo** (⌘Z on macOS, Ctrl+Z on Windows) takes it back, and nothing is stored on the unit until you **Save**.
+- Expansion tones are read from the AX-Edge after you connect – a couple of seconds the first time, shown in the status bar – and then remembered on your computer (Windows: `%LOCALAPPDATA%\AxEdgeEditor\expansion-tones.json`, macOS: `~/Library/Application Support/AxEdgeEditor/expansion-tones.json`). When you install or remove an expansion, the editor notices on the next connection and reads them again. Without a connection the editor shows the expansion tones it remembers; a part that plays an expansion tone it doesn't know shows its bank and program number, e.g. *Bank 93/0 PC 2*.
 - User tone names and categories come from the unit (or the backup you opened); the preset names come with the editor. If **Preset tones** shows 0, the file `preset-tones.json` is missing from the editor's folder – a part keeps its preset, shown by number (e.g. *P0040*).
 
 ## Controllers
