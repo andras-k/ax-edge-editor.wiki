@@ -8,7 +8,7 @@ You need a connection to the AX-Edge (or the virtual unit) – the tone is read 
 
 ## The window
 
-- **Top bar**: the tone's slot and **name** (16 characters), its **category**, the switch between **Visual** and **Detail**, **Play on the AX-Edge**, **Revert** and **Save**.
+- **Top bar**: the tone's slot and **name** (16 characters), its **category**, the switch between **Visual** and **Detail**, **Play on the AX-Edge**, **Import from ZENOLOGY…**, **Revert** and **Save**.
 
 ### Visual
 
@@ -69,6 +69,16 @@ Picking **WAVE L** also sets the bank (**WAVE GROUP** and **WAVE GROUP ID**) and
 
 The names are read from the AX-Edge the first time you open a tone editor – about half a minute over Bluetooth, shown in the status bar – and then remembered on your computer (Windows: `%LOCALAPPDATA%\AxEdgeEditor\wave-list.json`, macOS: `~/Library/Application Support/AxEdgeEditor/wave-list.json`). When you install or remove an expansion, the editor notices and reads them again; **Read again from the AX-Edge** in the browser does it by hand. A tone that uses an expansion that isn't on the unit shows the wave as a number, e.g. *EXZ007 #12*.
 
+## Importing a ZENOLOGY tone
+
+**Import from ZENOLOGY…** in the top bar loads a tone you made in ZENOLOGY into the tone you are editing, without a USB stick:
+
+1. Pick a ZENOLOGY user bank (`.bin`) or a tone export (`.svz`). The dialog starts in ZENOLOGY's own folder when it finds it – on macOS `~/Library/Application Support/Roland Cloud/ZENOLOGY`, on Windows it looks in `%APPDATA%\Roland Cloud\ZENOLOGY`; otherwise browse to the folder ZENOLOGY shows for its user banks.
+2. A file with one tone loads at once. A bank shows its tones (empty **INITIAL TONE** slots are left out); search by name or category, then **Use tone** or double-click.
+3. The tone, with its name and category, replaces everything in the editor. Nothing is written to the AX-Edge yet: listen with **Play on the AX-Edge**, then **Save** it into the slot (with the usual safety copy) or **Revert**.
+
+Catches: ZENOLOGY saves a bank to disk only every few minutes, so a tone you just wrote in ZENOLOGY may not be in the `.bin` yet – wait a moment or use a tone export. A tone that uses waves of an expansion your AX-Edge doesn't have won't sound the same. A greyed-out tone in the list can't be read (a value out of range) and can't be used.
+
 ## Hearing your edits
 
 Switch on **Play on the AX-Edge**: part 1 of the program currently selected on the unit then plays this tone, and every change is heard right away. Nothing is stored. When you switch it off or close the window, part 1 gets its own tone back and the unit forgets the unsaved edits.
@@ -79,6 +89,6 @@ Switch on **Play on the AX-Edge**: part 1 of the program currently selected on t
 
 Closing the window with unsaved edits asks whether to save them.
 
-> Not yet: restoring tone safety copies from the **Backups** screen, and importing ZENOLOGY tones.
+> Not yet: restoring tone safety copies from the **Backups** screen.
 
 Back to **[[Library]]**
