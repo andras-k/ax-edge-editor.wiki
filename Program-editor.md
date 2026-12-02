@@ -96,7 +96,7 @@ The same bars for velocity 1–127: a part only sounds when you play within its 
 | Section | Settings |
 |---|---|
 | **ON / OFF** | Whether the part plays at all. |
-| **TONE** | A button with the part's tone (number and name). Click it to open the [tone browser](#choosing-a-tone--the-tone-browser). Below it: whether it's a user tone or a preset, and the preset's category. |
+| **TONE** | A button with the part's tone (number and name). Click it to open the [tone browser](#choosing-a-tone--the-tone-browser). Below it: whether it's a user tone or a preset, and the preset's category. For a user tone, **Edit tone** opens it in the [[tone editor\|Tone-editor]] – saving it there changes every program that uses that tone. Preset tones can't be edited; choose a user tone instead. |
 | **KEYBOARD** | **From** / **To** as note names (type e.g. `C2` or `F#3`), **Fade low** / **Fade high** (the part fades in/out over that many keys at the ends of its range – for smooth crossfades), **Velocity from / to**, **Arpeggio in this zone**. |
 | **MIX & TUNING** | Level, Pan, Octave (±3), Coarse (±48 semitones), Fine (±50 cents), Chorus send, Reverb send. |
 | **PLAYING** | Mono / Poly, Legato, Portamento, Unison, Bend range. *Tone* means "use the setting stored in the tone". |

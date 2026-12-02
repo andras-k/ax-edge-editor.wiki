@@ -2,7 +2,7 @@ The tone editor changes one of your **user tones** (T001–T256) – the sound i
 
 ## Opening it
 
-Go to **Library** → **Tones**, click a tone and press **Edit tone**. The editor opens in its own window, so you can keep the main window (and other tones) open next to it. Pressing **Edit tone** for a tone that is already open brings its window to the front.
+Go to **Library** → **Tones**, click a tone and press **Edit tone**. Or, while editing a program, select a part that plays a user tone and press **Edit tone** under **TONE** in the inspector (see [[Program editor|Program-editor]]). The editor opens in its own window, so you can keep the main window (and other tones) open next to it. Pressing **Edit tone** for a tone that is already open brings its window to the front.
 
 You need a connection to the AX-Edge (or the virtual unit) – the tone is read from the unit when the window opens.
 
