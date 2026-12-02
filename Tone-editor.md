@@ -8,7 +8,7 @@ You need a connection to the AX-Edge (or the virtual unit) – the tone is read 
 
 ## The window
 
-- **Top bar**: the tone's slot and **name** (16 characters), its **category**, the switch between **Visual** and **Detail**, **Play on the AX-Edge**, **Tools…** (import from ZENOLOGY, copy or swap partials), **↶ / ↷** (undo, redo), **Revert** and **Save**.
+- **Top bar**: the tone's slot and **name** (16 characters), its **category**, the switch between **Visual** and **Detail**, **Play on the AX-Edge**, **Tools…** (import from ZENOLOGY, copy or swap partials, save a copy into another slot), **↶ / ↷** (undo, redo), **Revert** and **Save**.
 
 ### Visual
 
@@ -96,7 +96,9 @@ Switch on **Play on the AX-Edge**: part 1 of the program currently selected on t
 
 ## Saving
 
-**Save** writes the tone into its slot on the unit. Like every write, the editor first keeps a **safety copy** of the old tone (`T012 Name 2026-12-02 183000.syx`, see [[Backups]]), then reads the slot back to check it. Every program that uses this tone sounds different from now on – check **USED IN** in [[Library]] first. To go back, restore the safety copy on the **Tones** tab of [[Backups]]. **Revert** throws away the unsaved edits.
+**Save** writes the tone into its slot on the unit. Like every write, the editor first keeps a **safety copy** of the old tone (`T012 Name 2026-12-02 183000.syx`, see [[Backups]]), then reads the slot back to check it. Every program that uses this tone sounds different from now on – check **USED IN** in [[Library]] first. To go back, restore the safety copy on the **Tones** tab of [[Backups]].
+
+**Tools…** → **SAVE A COPY INTO SLOT** writes the tone as it is now into **another** user tone slot – to keep the original and try a variation, or to make a second version of a tone. Pick the slot (its current name is shown), click **Save copy to T…** and confirm with **Write**. That slot gets a safety copy first, like every write. The window stays on its own tone, and its edits stay unsaved until you **Save** them too. If the target slot is open in another tone editor window, close that window without saving first. **Revert** throws away the unsaved edits.
 
 Closing the window with unsaved edits asks whether to save them.
 
