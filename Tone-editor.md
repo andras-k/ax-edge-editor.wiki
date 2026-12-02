@@ -8,7 +8,25 @@ You need a connection to the AX-Edge (or the virtual unit) – the tone is read 
 
 ## The window
 
-- **Top bar**: the tone's slot and **name** (16 characters), its **category**, **Play on the AX-Edge**, **Revert** and **Save**.
+- **Top bar**: the tone's slot and **name** (16 characters), its **category**, the switch between **Visual** and **Detail**, **Play on the AX-Edge**, **Revert** and **Save**.
+
+### Visual
+
+**Visual** (like ZENOLOGY's **VISUAL EDIT**) shows one partial at a time – pick it with **PARTIAL 1–4** above the panels (a grey dot means the partial is switched off). Four panels:
+
+- **PITCH** – the pitch envelope, tuning and how much the envelope and the LFOs move the pitch.
+- **FILTER** – filter type, cutoff, resonance and their key and velocity response.
+- **FILTER ENV** – the filter envelope, its depth and velocity sensitivity, and the LFO depths on the filter.
+- **AMP** – the amp envelope, level, pan, velocity sensitivity and the LFO depths on the volume.
+
+Drag a point of an envelope: **sideways** changes its time (**T1–T4**), **up and down** its level (**L0–L4**). The values of the point under the mouse are shown in the graph's top-left corner. Each time has its own slot of the graph, so a point only moves within its slot; the times are drawn by their value, not in seconds (Roland doesn't publish how a value turns into milliseconds). The amp envelope always starts and ends at silence; the pitch envelope goes up and down from the middle line.
+
+Everything you change here is an ordinary edit: you hear it with **Play on the AX-Edge**, and **Revert** / **Save** work as usual. The editor opens in the mode you used last.
+
+### Detail
+
+**Detail** (like **PRO EDIT**) shows every parameter of all four partials:
+
 - **Left**: the sections in ZENOLOGY's order – **COMMON**, **STRUCTURE**, **KEYBOARD**, **OSC**, **PITCH**, **PITCH ENV**, **FILTER**, **FILTER ENV**, **AMP**, **AMP ENV**, **LFO**, **STEP LFO**, **EQ**, **OUTPUT**, **CONTROL**, **MATRIX CONTROL**, then **MFX** and **AX-EDGE ONLY**.
 - **Right**: one row per parameter. Parameters that each partial has get four columns, **PARTIAL 1–4**; a grey dot in the header means that partial is switched off (**PARTIAL n SW** in **COMMON**).
 
@@ -38,6 +56,6 @@ Switch on **Play on the AX-Edge**: part 1 of the program currently selected on t
 
 Closing the window with unsaved edits asks whether to save them.
 
-> Not yet: graphs (envelopes, filter, LFO – the *Visual Edit* view), restoring tone safety copies from the **Backups** screen, and importing ZENOLOGY tones.
+> Not yet: the other graphs of *VISUAL EDIT* (filter curve, LFO and step LFO, EQ, oscillator shape, key and velocity ranges), restoring tone safety copies from the **Backups** screen, and importing ZENOLOGY tones.
 
 Back to **[[Library]]**
