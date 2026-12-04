@@ -25,6 +25,7 @@ At startup the library is shown from the cache and refreshed from the unit in th
 Every slot is backed up before it's overwritten. Open **Backups → Safety copies of slots**, pick the copy and **Restore** it into the slot.
 
 ### Reporting a bug
-Open an [issue](https://github.com/andras-k/ax-edge-editor/issues) and describe what you did and what happened. Please attach the log for that day:
-`%LOCALAPPDATA%\AxEdgeEditor\logs\editor-yyyyMMdd.log` (macOS: `~/Library/Application Support/AxEdgeEditor/logs/`).
-Mention your system (Windows / macOS), the app version and whether you used USB or Bluetooth.
+Click **Report a problem** at the right end of the status bar (on macOS also **Help → Report a Problem**). Your browser opens a new [issue](https://github.com/andras-k/ax-edge-editor/issues) on GitHub with a short form and the editor version, your system and the unit's firmware and connection (USB / Bluetooth) already filled in. You need a free GitHub account to send it.
+
+Describe what you did and what happened, and please attach the log for that day:
+`%LOCALAPPDATA%\AxEdgeEditor\logs\editor-yyyyMMdd.log` (macOS: `~/Library/Application Support/AxEdgeEditor/logs/`). The editor never sends the log by itself.
