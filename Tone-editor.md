@@ -80,6 +80,15 @@ The names are read from the AX-Edge the first time you open a tone editor – ab
 
 Both are one undo step.
 
+### Starting from scratch
+
+**Tools…** → **INITIALIZE** puts things back to the initial values – the same ones ZENOLOGY uses for an empty slot (its *INITIAL TONE*):
+
+- **Init partial** – the partial picked next to it (it starts at the partial you are looking at) gets the initial settings: OSC with INT-B wave 1, an open filter, plain envelopes, LFOs, EQ, full key and velocity range. Its on/off switch and everything the partials share (structure, MFX, tone level) stay as they are.
+- **Init whole tone** – the whole tone starts again from the initial tone: named *INIT TONE*, category *No Assign*, partial 1 on and partials 2–4 off (identical to partial 1, ready to switch on).
+
+Both are one undo step, and nothing is stored on the unit until you **Save**. Catch: the AX-Edge's own empty slots are also called *INIT TONE*, but they hold a different sound (a synth tone), so initializing here won't make a tone match those slots.
+
 ## Importing a ZENOLOGY tone
 
 **Tools…** → **Import from ZENOLOGY…** in the top bar loads a tone you made in ZENOLOGY into the tone you are editing, without a USB stick:
