@@ -25,7 +25,7 @@ You can also open a program from **MY PROGRAMS** in the sidebar or from **Librar
 
 ### What did I change? – the change list
 
-Click the orange *Unsaved · n changes* badge in the top bar. A list opens with every setting that differs from the version stored in the slot, grouped like the tabs (**Program**, each part, **Part 1 MFX** …, **Chorus**, **Reverb**, **Part 1 EQ** …, **Arpeggio**, **Vocoder**, **Carrier**). Each line shows the **saved value → your edit**, read the way the editor shows it: notes (*C-1 → C2*), dB, Hz, tone names, effect types and their parameter names.
+Click the orange *Unsaved · n changes* badge in the top bar. A list opens with every setting that differs from the version stored in the slot, grouped like the tabs (**Program**, each part, **Part 1 MFX** …, **Carrier MFX**, **Chorus**, **Reverb**, **Part 1 EQ** …, **Arpeggio**, **Vocoder**, **Carrier**). Each line shows the **saved value → your edit**, read the way the editor shows it: notes (*C-1 → C2*), dB, Hz, tone names, effect types and their parameter names.
 
 - The list counts settings, and so does the badge – a renamed program is one change, however many letters you typed.
 - *Other data: n B* means bytes changed that the editor has no name for (for example parameters the editor doesn't show). They are still saved and reverted with the rest.
@@ -142,6 +142,7 @@ The **Signal path** shows, for each part:
 **part → MFX → DRY or IFX → chorus / reverb sends**
 
 - **MFX** – each part has its own multi-effect (Program MFX 1–4).
+- **Carrier** – the last row is the vocoder's carrier (the fifth part, see [Vocoder](#vocoder)). It has its own **Carrier MFX**, **MFX from tone** and **→ DRY / → IFX**, which work like those of the parts; you hear them only while the vocoder is on.
 - **MFX from tone** – the part uses the effect stored in its tone instead of the program's MFX. Tones often come with a carefully set effect; tick this to keep it.
 - **→ DRY / → IFX** – click to switch. *DRY* goes straight to the output, *IFX* sends the part through the one **shared insert effect**. Use IFX for an effect that should treat several parts together.
 - **Cho / Rev** – the part's chorus and reverb sends (set in the inspector).
@@ -171,6 +172,8 @@ The vocoder makes an instrument "talk": your voice on the **MIC** input shapes t
 - **VOCODER** – **On / Off**, **Character** (*Sharp* = emphasises the voice, *Soft* = emphasises the instrument, *Long* = vintage sound with a long decay), **Level** (output), **Carrier level** (how loud the instrument goes into the vocoder).
 - **MIC** – **Sensitivity**, **Mic mix** (adds the plain mic sound – makes consonants clearer), **Mic high-pass** (only the mic's frequencies above this are mixed in, i.e. the *s* and *t* sounds; *BYPASS* = no filter).
 - **CARRIER KEYBOARD** – which keys and velocities play the carrier; drag the bar like on the *Parts & zones* tab.
+
+The carrier's effect is on the **Effects** tab (row **Carrier**, box **Carrier MFX**).
 
 The tab warns you when the vocoder can't be heard: the vocoder is off, the carrier part is off, or a level is 0. Between words, the **mic noise suppressor** in **System → General** keeps it quiet.
 

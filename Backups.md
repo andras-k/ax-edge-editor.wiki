@@ -51,4 +51,8 @@ The **Tones** tab next to **Programs** lists the user tones of the selected back
 
 - **System settings** can't be restored from this screen yet. The files are complete, though, so nothing is lost.
 
+### Backups made by older versions
+
+Older versions of the editor didn't read the vocoder carrier's effect (**Carrier MFX**). Backups, safety copies and library files made by them don't contain it. When you restore or write such a program, the slot keeps the carrier MFX it already has; everything else is restored. New backups contain it.
+
 Next: **[[System settings|System-settings]]** · Problems? **[[Troubleshooting]]**
